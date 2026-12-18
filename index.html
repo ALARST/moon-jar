@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFF8EE" />
+    <link rel="apple-touch-icon" href="./moonjar-180.png" />
+    <meta name="apple-mobile-web-app-title" content="月罐" />
+    <title>月罐 · 学生生活费复盘</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('moonjar_settings_v1');
+          var mode = raw ? JSON.parse(raw).themeMode : 'warm';
+          var resolved = mode;
+          if (mode === 'system') {
+            resolved = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'warm';
+          }
+          document.documentElement.setAttribute('data-theme', resolved === 'dark' ? 'dark' : 'warm');
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'warm');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DxtVSWgN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BYMVH-7e.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+

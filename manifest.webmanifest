@@ -1,0 +1,21 @@
+{
+  "name": "月罐 MoonJar · 学生生活费复盘",
+  "short_name": "月罐",
+  "lang": "zh-CN",
+  "description": "月初装得进，月底留得住。随时安排生活费、记账和复盘。",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF8EE",
+  "theme_color": "#2E3A59",
+  "icons": [
+    { "src": "./moonjar-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./moonjar-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./moonjar-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "记一笔", "url": "./#/record" },
+    { "name": "账单日历", "url": "./#/record?view=calendar" }
+  ]
+}
