@@ -31,6 +31,19 @@ self.addEventListener('fetch', event => {
   const path = url.origin + url.pathname;
   const key = request.mode === 'navigate' && path === self.registration.scope
     ? new URL('index.html', self.registration.scope).href : path;
+  if (path.startsWith(self.registration.scope + 'ocr/')) {
+    event.respondWith((async () => {
+      const cache = await caches.open(cacheName);
+      const cached = await cache.match(request);
+      if (cached) return cached;
+      const response = await fetch(request);
+      if (response.ok && !response.headers.get('content-type')?.includes('text/html')) {
+        await cache.put(request, response.clone()).catch(() => {});
+      }
+      return response;
+    })());
+    return;
+  }
   if (!urls.has(key)) return;
   event.respondWith((async () => {
     const cached = await caches.match(key, { cacheName });
