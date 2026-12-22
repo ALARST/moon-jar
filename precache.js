@@ -1,1 +1,1 @@
-self.moonjarAssets = ["assets/index-DWtIMx_k.js","assets/index-k70BxELG.css","assets/ocr-BFMavmyl.js"];
+self.moonjarAssets = ["assets/index-B1u8Hwr-.js","assets/index-DVmxpMqM.css","assets/ocr-CrVKye0w.js"];
